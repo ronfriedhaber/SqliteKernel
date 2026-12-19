@@ -1,0 +1,6 @@
+.DS_Store
+/build/
+/target/
+
+## ignore summaries
+STORAGE.md

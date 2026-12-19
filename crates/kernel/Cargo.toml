@@ -1,0 +1,10 @@
+[package]
+name = "kernel"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+block = { path = "../block" }
+heapless = "0.9.4"
+smoltcp = { version = "0.13.1", default-features = false, features = ["medium-ethernet", "proto-ipv4", "socket-tcp"] }
+sqlite-vfs = { path = "../sqlite-vfs" }
